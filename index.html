@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laura Cadavid | Analítica de Datos & Optimización</title>
+  <style>
+    :root {
+      --borgona: #4a1936;
+      --borgona-oscuro: #321024;
+      --rosa-palo: #f6e7ec;
+      --rosa-suave: #fdf8fa;
+      --borde: #e5cad4;
+      --texto: #2b2227;
+      --gris: #665860;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--rosa-suave);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--borgona-oscuro), var(--borgona));
+      color: #fff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.4rem; }
+    header p.subtitulo {
+      font-size: 1.1rem;
+      color: var(--rosa-palo);
+      max-width: 720px;
+      margin: 0 auto 1.2rem;
+    }
+    .links-top a {
+      display: inline-block;
+      margin: 0.3rem;
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      background-color: var(--rosa-palo);
+      color: var(--borgona-oscuro);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .links-top a:hover { opacity: 0.9; }
+    main {
+      max-width: 1050px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+    h2 {
+      color: var(--borgona);
+      font-size: 1.5rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 2px solid var(--borde);
+      padding-bottom: 0.4rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 12px rgba(74, 25, 54, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background-color: var(--rosa-palo);
+      color: var(--borgona);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.7rem;
+      width: fit-content;
+    }
+    .card h3 { color: var(--borgona-oscuro); margin-bottom: 0.6rem; font-size: 1.15rem; }
+    .card p { color: var(--gris); font-size: 0.94rem; margin-bottom: 1rem; }
+    .tags { margin-bottom: 1.1rem; }
+    .tags span {
+      display: inline-block;
+      background: #f3eff1;
+      color: var(--texto);
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      margin: 0.15rem 0.2rem 0.15rem 0;
+    }
+    .card-actions a {
+      display: inline-block;
+      margin-right: 0.6rem;
+      margin-top: 0.3rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary { background-color: var(--borgona); color: #fff; }
+    .btn-secondary { border: 1px solid var(--borgona); color: var(--borgona); }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--gris);
+      font-size: 0.88rem;
+      margin-top: 3rem;
+      border-top: 1px solid var(--borde);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Laura Patricia Eraso Cadavid</h1>
+    <p class="subtitulo">
+      Ingeniera Industrial · Maestría en Inteligencia Analítica de Datos (MIAD - Uniandes)<br>
+      Gestión de Proyectos · Analítica de Datos · Inteligencia de Negocios · Optimización de Procesos
+    </p>
+    <div class="links-top">
+      <a href="https://github.com/lauraKdavid" target="_blank">GitHub</a>
+      <a href="#proyectos">Ver Proyectos</a>
+    </div>
+  </header>
+
+  <main id="proyectos">
+    <h2>Portafolio de Proyectos</h2>
+    <div class="grid">
+
+      <article class="card">
+        <div>
+          <span class="badge">Analítica Predictiva</span>
+          <h3>Predicción de Precios Inmobiliarios</h3>
+          <p>Modelado estadístico y de aprendizaje automático para estimar el valor comercial de inmuebles a partir de características físicas y de ubicación.</p>
+          <div class="tags"><span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>Regresión</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="informes/informe_inmobiliaria.html">Ver Informe</a>
+          <a class="btn-secondary" href="https://github.com/lauraKdavid" target="_blank">Código</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">BI &amp; Modelado ROLAP</span>
+          <h3>Tablero de Control — Seguros RaSa</h3>
+          <p>Diseño dimensional ROLAP en MySQL y tablero ejecutivo en Looker Studio para monitorear coberturas de planes de salud y condiciones históricas.</p>
+          <div class="tags"><span>SQL</span><span>MySQL</span><span>ROLAP</span><span>Looker Studio</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="#" target="_blank">Ver Tablero</a>
+          <a class="btn-secondary" href="https://github.com/lauraKdavid" target="_blank">Modelo SQL</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">BI &amp; Cadena de Suministro</span>
+          <h3>Tablero ROLAP — Wide World Importers</h3>
+          <p>Arquitectura de bodega de datos y visualización interactiva para el seguimiento de movimientos de inventario, rotación y desempeño comercial.</p>
+          <div class="tags"><span>SQL</span><span>ETL</span><span>Modelado Estrella</span><span>Looker Studio</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="#" target="_blank">Ver Tablero</a>
+          <a class="btn-secondary" href="https://github.com/lauraKdavid" target="_blank">Modelo SQL</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Analítica Exploratoria</span>
+          <h3>Análisis de Resultados ICFES</h3>
+          <p>Exploración estadística y visualización de factores asociados al desempeño académico para identificar brechas y patrones clave.</p>
+          <div class="tags"><span>Python</span><span>R</span><span>Visualización</span><span>EDA</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="informes/informe_icfes.html">Ver Informe</a>
+          <a class="btn-secondary" href="https://github.com/lauraKdavid" target="_blank">Código</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">En Construcción · Operaciones</span>
+          <h3>Monitoreo de Rutas de Recolección de Residuos</h3>
+          <p>Tablero operativo para el seguimiento de rutas de recolección, control de capacidad por vehículo y detección temprana de cargas y sobrecargas.</p>
+          <div class="tags"><span>SQL</span><span>Python</span><span>Looker Studio</span><span>Operaciones</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-secondary" href="https://github.com/lauraKdavid" target="_blank">Próximamente</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    Cartagena de Indias, Colombia · Portafolio Profesional de Analítica de Datos
+  </footer>
+
+</body>
+</html>
